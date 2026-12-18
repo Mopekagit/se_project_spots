@@ -59,8 +59,6 @@ const profileAvatarEl = document.querySelector(".profile__avatar");
 const deleteModal = document.querySelector("#delete-modal");
 const deleteForm = deleteModal.querySelector(".modal__form");
 const deleteSubmitBtn = deleteForm.querySelector(".modal__delete-btn");
-console.log("Delete button HTML:", deleteSubmitBtn.outerHTML);
-console.log("Delete form HTML:", deleteForm.innerHTML);
 const deleteCloseBtn = deleteModal.querySelector(".modal__card-close-btn");
 const deleteCancelBtn = deleteModal.querySelector(".modal__cancel-btn");
 
@@ -94,10 +92,7 @@ let selectedCard, selectedCardId;
 const cardDeleteSubmit = (evt) => {
   evt.preventDefault();
 
-  console.log("Delete handler running!");
-  console.log("Selected card ID:", selectedCardId);
-
-  setButtonText(deleteSubmitBtn, true, "Delete", "Deleting...");
+  setButtonText(deleteSubmitBtn, true, "Delete", "Deleting..."); 
 
   api
     .deleteCard(selectedCardId)
@@ -193,8 +188,6 @@ function handleEditProfileSubmit(evt) {
 
   closeModal(editProfileModal);
 }
-
-// todo: implement loading text for all other form submissions
 
 editProfileBtn.addEventListener("click", function () {
   editProfileNameInput.value = profileNameEl.textContent;

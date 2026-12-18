@@ -134,7 +134,7 @@
     text-align: center;
   }
 
-  .profile__avatar-btn {
+.profile__avatar-btn {
   visibility: visible;
   opacity: 1;
   display: flex;

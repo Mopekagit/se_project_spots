@@ -4,12 +4,48 @@
   border-bottom: 1px solid rgba(33, 33, 33, 0.4);
 }
 
-.profile__avatar {
+.profile__avatar-container {
+  position: relative;
   margin-right: 20px;
+  
+}
+
+.profile__avatar-btn {
+  position: absolute;
+  width: 100%;
+  height: 190px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  border: none;
+  border-radius: 8px;
+  visibility: hidden;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  font-family: Poppins, Arial, sans-serif;
+  font-size: 20px;
+  padding-bottom: 12px;
+  cursor: pointer;
+  cursor: pointer;
+}
+
+.profile__avatar-btn::after {
+  content: "";
+}
+
+.profile__avatar-container:hover .profile__avatar-btn {
+  visibility: visible;
+}
+
+
+
+.profile__avatar {
   height: 190px;
   width: 190px;
   border-radius: 8px;
 }
+
+
 
 .profile__column {
   display: flex;
@@ -98,6 +134,37 @@
     text-align: center;
   }
 
+.profile__avatar-btn {
+  visibility: visible;
+  opacity: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  padding: 8px;
+  bottom: 8px;
+  right: 8px;
+  top: auto;
+  left: auto;
+  background: rgba(0, 0, 0, 0.55);
+  border: none;
+  border-radius: 8px;
+}
+
+  .profile__avatar-btn::after {
+    content: none;
+
+}
+
+ .profile__AvatarEditBtn {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+  
   .profile__avatar {
     margin-bottom: 12px;
     margin-right: 0;
